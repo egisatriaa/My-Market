@@ -1,5 +1,5 @@
 ## Preview Website
-https://egiisatriadyw.github.io/E-commerce_Project/
+https://mymarkett.netlify.app/
 
 
 ---
