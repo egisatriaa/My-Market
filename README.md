@@ -104,7 +104,7 @@ Meskipun menggunakan vanilla JS, struktur kode dirancang agar **tidak bentrok** 
 - 5. location
 - 6. Wishlist/Favorite
 - 7. Pages dan dropdownya
-- 8.Contact Us
+- 8. Contact Us
 - 9. Footer belum ada hyperlink
 ---
 
